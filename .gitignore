@@ -1,0 +1,6 @@
+# Logs générés par le script
+logs/
+
+# Dossiers de sortie (contenu généré par playlist)
+output/
+
